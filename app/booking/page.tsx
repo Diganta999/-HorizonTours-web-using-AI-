@@ -4,7 +4,7 @@ export default function BookingPage() {
   return (
     <>
       <Navigation />
-      <main className="pt-20">
+      <main className="pt-24">
         <iframe
           src="/booking_flow/code.html"
           className="w-full h-screen border-none"

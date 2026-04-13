@@ -4,7 +4,7 @@ export default function ContactPage() {
   return (
     <>
       <Navigation />
-      <main className="pt-20">
+      <main className="pt-24">
         <iframe
           src="/contact_page/code.html"
           className="w-full h-screen border-none"

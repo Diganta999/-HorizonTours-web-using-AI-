@@ -38,12 +38,12 @@ export default function RegisterPage() {
   return (
     <>
       <Navigation />
-      <main className="pt-24 min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-950 dark:via-slate-900 dark:to-blue-950">
-        <div className="flex items-center justify-center px-4 py-12">
+      <main className="pt-24 min-h-screen bg-linear-to-br from-slate-50 via-white to-blue-50 dark:from-slate-950 dark:via-slate-900 dark:to-blue-950">
+        <div className="flex items-center justify-center px-4 py-20">
           <div className="w-full max-w-md">
             {/* Header */}
             <div className="text-center mb-8">
-              <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 mb-4 shadow-lg">
+              <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-linear-to-br from-cyan-500 to-blue-600 mb-4 shadow-lg">
                 <span className="text-white font-black text-xl">▲</span>
               </div>
               <h1 className="text-3xl font-black text-slate-900 dark:text-white mb-2">
@@ -56,10 +56,10 @@ export default function RegisterPage() {
 
             {/* Form Container */}
             <div className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl border border-slate-200/50 dark:border-slate-800/50 p-8 backdrop-blur-xl">
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form onSubmit={handleSubmit} className="space-y-6">
                 {/* Full Name */}
                 <div>
-                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">
+                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">
                     Full Name
                   </label>
                   <input
@@ -75,7 +75,7 @@ export default function RegisterPage() {
 
                 {/* Email */}
                 <div>
-                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">
+                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">
                     Email Address
                   </label>
                   <input
@@ -91,7 +91,7 @@ export default function RegisterPage() {
 
                 {/* Password */}
                 <div>
-                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">
+                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">
                     Password
                   </label>
                   <input
@@ -107,7 +107,7 @@ export default function RegisterPage() {
 
                 {/* Confirm Password */}
                 <div>
-                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">
+                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">
                     Confirm Password
                   </label>
                   <input
@@ -122,7 +122,7 @@ export default function RegisterPage() {
                 </div>
 
                 {/* Terms Checkbox */}
-                <div className="flex items-center gap-3 pt-2">
+                <div className="flex items-center gap-3 pt-6">
                   <input
                     type="checkbox"
                     name="acceptTerms"
@@ -141,13 +141,13 @@ export default function RegisterPage() {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full mt-6 px-6 py-3 font-bold text-white bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 dark:from-cyan-600 dark:to-blue-700 dark:hover:from-cyan-500 dark:hover:to-blue-600 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-95 transition-all duration-200"
+                  className="w-full mt-8 px-6 py-3 font-bold text-white bg-linear-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 dark:from-cyan-600 dark:to-blue-700 dark:hover:from-cyan-500 dark:hover:to-blue-600 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-95 transition-all duration-200"
                 >
                   Create Account
                 </button>
 
                 {/* Divider */}
-                <div className="relative my-6">
+                <div className="relative my-8">
                   <div className="absolute inset-0 flex items-center">
                     <div className="w-full border-t border-slate-300 dark:border-slate-700"></div>
                   </div>
@@ -184,7 +184,7 @@ export default function RegisterPage() {
             </div>
 
             {/* Login Link */}
-            <p className="text-center mt-6 text-slate-600 dark:text-slate-400">
+            <p className="text-center mt-8 text-slate-600 dark:text-slate-400">
               Already have an account?{' '}
               <Link href="/auth" className="text-cyan-600 dark:text-cyan-400 hover:underline font-semibold">
                 Sign in

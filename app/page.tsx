@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <>
       <Navigation />
-      <main className="pt-20">
+      <main className="pt-24">
         <iframe
           src="/home_page_premium_landing/code.html"
           className="w-full h-screen border-none"

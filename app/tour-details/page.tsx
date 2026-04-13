@@ -4,7 +4,7 @@ export default function TourDetailsPage() {
   return (
     <>
       <Navigation />
-      <main className="pt-20">
+      <main className="pt-24">
         <iframe
           src="/tour_details/code.html"
           className="w-full h-screen border-none"

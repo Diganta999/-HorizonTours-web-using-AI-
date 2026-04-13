@@ -4,7 +4,7 @@ export default function AboutPage() {
   return (
     <>
       <Navigation />
-      <main className="pt-20">
+      <main className="pt-24">
         <iframe
           src="/about_us/code.html"
           className="w-full h-screen border-none"
