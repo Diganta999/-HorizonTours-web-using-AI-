@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "secondary-container": "#67daff",
+                "primary-fixed": "#c1e8ff",
+                "on-primary-fixed": "#001e2b",
+                "on-tertiary-fixed-variant": "#70371d",
+                "error-container": "#ffdad6",
+                "surface-tint": "#056687",
+                "on-primary-container": "#fbfcff",
+                "outline": "#717786",
+                "surface-container-lowest": "#ffffff",
+                "primary-container": "#2e7c9e",
+                "on-secondary-fixed-variant": "#004e60",
+                "on-error": "#ffffff",
+                "surface-container-high": "#e9e8ea",
+                "tertiary-container": "#a76345",
+                "tertiary": "#8a4b2f",
+                "on-surface": "#1b1c1e",
+                "surface-container": "#efedf0",
+                "on-error-container": "#93000a",
+                "secondary": "#00677f",
+                "on-background": "#1b1c1e",
+                "surface-container-low": "#f5f3f5",
+                "on-secondary-container": "#005e74",
+                "error": "#ba1a1a",
+                "surface": "#faf9fb",
+                "surface-bright": "#faf9fb",
+                "primary-fixed-dim": "#88cff5",
+                "inverse-primary": "#88cff5",
+                "secondary-fixed-dim": "#60d4f9",
+                "on-primary-fixed-variant": "#004d67",
+                "outline-variant": "#c1c6d7",
+                "secondary-fixed": "#b6ebff",
+                "surface-container-highest": "#e3e2e4",
+                "surface-dim": "#dbd9dc",
+                "on-tertiary-container": "#fffbff",
+                "background": "#faf9fb",
+                "inverse-surface": "#2f3032",
+                "on-surface-variant": "#414754",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed": "#360f00",
+                "tertiary-fixed-dim": "#ffb597",
+                "surface-variant": "#e3e2e4",
+                "primary": "#006384",
+                "inverse-on-surface": "#f2f0f3",
+                "on-tertiary": "#ffffff",
+                "on-secondary": "#ffffff",
+                "on-secondary-fixed": "#001f28",
+                "tertiary-fixed": "#ffdbcd"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "fontFamily": {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Plus Jakarta Sans"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(250, 249, 251, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #006384 0%, #2e7c9e 100%);
+        }
+        /* Hide nav when embedded in Next.js app */
+        header[class*="fixed top-0"],
+        nav[class*="fixed top-0"] {
+            display: none !important;
+        }
+        body {
+            padding-top: 0 !important;
+        }
+        main, section {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black text-cyan-900 dark:text-cyan-100 font-headline tracking-tight">HorizonTours</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors duration-300 font-headline font-bold tracking-tight" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors duration-300 font-headline font-bold tracking-tight" href="#">Tours</a>
+<a class="text-cyan-700 dark:text-cyan-400 border-b-2 border-cyan-700 dark:border-cyan-400 pb-1 font-headline font-bold tracking-tight" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors duration-300 font-headline font-bold tracking-tight" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors" data-icon="dark_mode">dark_mode</button>
+<div class="hidden sm:flex gap-2">
+<button class="px-5 py-2 text-sm font-semibold text-cyan-800 dark:text-cyan-400 hover:bg-cyan-50 dark:hover:bg-cyan-900/20 rounded-full transition-all">Login</button>
+<button class="px-5 py-2 text-sm font-bold text-white bg-gradient-to-br from-primary to-primary-container rounded-full shadow-md hover:scale-105 active:scale-95 transition-all">Register</button>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-8 py-20 overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest text-primary bg-primary-fixed rounded-full font-label uppercase">Our Mission</span>
+<h1 class="text-5xl md:text-7xl font-extrabold text-on-surface font-headline leading-[1.1] mb-8 tracking-tighter">
+                        Crafting <span class="text-primary italic">Journeys</span> Not Just Trips.
+                    </h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                        At HorizonTours, we believe travel is a transformative dialogue between the soul and the world. We curate moments that linger long after the suitcase is unpacked.
+                    </p>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="vibrant tropical beach with azure water and white sand under a clear blue sky, high-end travel editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhOqwAOhEBn_EZeTrYg4tG5kiJIxI6hZfNxBc8bH-t3laQ-3jHNslxIxdFozC1Kz8tLZtkaGZzrn1cpBBszHZERIjGeEIeBjjH6yITJV4ltWdywKGD8ZBhDp2_uMhC5zdoPm58ufPlv8JXDW_9iV1qy9p62wG4O6Ke0F2Vcs3t62KcPi2D_WS82r34Z_vrzNJUI6NJN2Jg8skoP5Fd0YOeQ_9rm9mdA7n3cHrXy6nbrWbq8c9zamnMh418I21fm6tJKWWYNy1JZA"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-64 aspect-square rounded-xl overflow-hidden shadow-xl -rotate-6 hidden md:block border-8 border-surface">
+<img class="w-full h-full object-cover" data-alt="sophisticated traveler looking at a mountain range through a large panoramic window of a luxury lodge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Oq0XfPI3CUMdwnsr3l_l_qikFNVRFCo2eIJL1P_hNWMYGD2YDLAcHVYrmp92wGz6lKxd_QL7gzxJEsVgqPQrVhiM6f24LfVtdriTs3W2FGupnLic7pBjfs2vt4j5Xfq8LbG3L6ZyPHxC7BgM0s3fX7yXGv4y3g2hMAgQ5vHGWiVLBCtvqZFXx24GVxWoZ0k82wRunip1zekfemm3M9_ASE-_arlZ75dRPJns760IvPpf7wSVV_slBtXWV8NIdiW-chXfdYvfDA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Story (Asymmetric Bento) -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-7 bg-surface-container-lowest p-10 rounded-xl shadow-sm border-l-4 border-primary">
+<h2 class="text-3xl font-bold font-headline mb-6">The Horizon Genesis</h2>
+<div class="space-y-4 text-on-surface-variant leading-relaxed">
+<p>Founded in 2014 by a group of disillusioned explorers, HorizonTours was born from a simple realization: the digital age had made booking easier, but travel less meaningful. The "standard" experience was a checklist, not a discovery.</p>
+<p>We set out to build a "Digital Concierge" — a system that leverages technology to remove friction while keeping the human element of curation at the forefront. Every destination in our portfolio is hand-vetted by our specialists who have lived the experience themselves.</p>
+</div>
+</div>
+<div class="md:col-span-5 relative min-h-[300px] rounded-xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="atmospheric photo of a wooden boat on a calm mountain lake at sunrise with ethereal mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKe0tBNPWURNU8uktILQPhko8-taaRawlqwT3MB1Bwf0uCgSa7bko8pnHGbaeqoHgdo1zhB7Ur17iT0smUmcEVRddVOUrJJ48Khz69rJ2z47yUqUkiXzlBB0qGqWWgqGFTaZTm4awHf7taCIgLgWO7JPSanbYM-5CUMJIDa-4xEYVwgs01wtEmvLu69HuXoUh1mYnXlf1NbcIn-0rgcq8DFMq0ijbu0-bQ8n0AUCW4_agB5arwj8Z6jCd88S23Ada8nNCWAXtBJw"/>
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+</div>
+<div class="md:col-span-4 aspect-square rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close up of local handcrafted pottery in a sunlit Mediterranean village market" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz0a-R1aO0rVUv0WbXl-1pwRZI1m4Ol5_woASfgJw1C29ImH8DVSDfjYYwJYBWv0u-DQrSnvVix2MfrKflbkS1cI2szNAGtVJYrn_NGBlOVEOnhJ7QUaD-naRnO0C7E8ePOmQqFy1vaZFgy6pmy-CgeOwyaMy5PYzGC4Ih6KZT7hLqnZ3vpp0zK0j939YwNG_B3-PAP3CIFtIRFneSIIR092pYLVZ9ShfHaG1eGgvKp7MoLVzu3dcoBOXaW4omnLboqx9oR4JBxg"/>
+</div>
+<div class="md:col-span-8 bg-primary text-on-primary p-12 rounded-xl flex flex-col justify-center">
+<blockquote class="text-2xl font-medium font-headline italic mb-6">
+                            "The world is a book and those who do not travel read only one page. We are here to help you write your own chapter."
+                        </blockquote>
+<p class="font-label font-bold tracking-widest uppercase text-sm opacity-80">— Elias Thorne, Founder</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Values -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-black font-headline tracking-tight mb-4">Values that Drive Us</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Our compass is set by principles that ensure every tour is ethical, immersive, and unforgettable.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col items-center text-center group">
+<div class="w-20 h-20 bg-secondary-fixed rounded-2xl flex items-center justify-center mb-8 transform group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-secondary-fixed-variant" data-icon="eco">eco</span>
+</div>
+<h3 class="text-xl font-bold mb-4 font-headline">Radical Sustainability</h3>
+<p class="text-on-surface-variant leading-relaxed">We don't just reduce our footprint; we actively invest in the local ecosystems and communities we visit.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-20 h-20 bg-primary-fixed rounded-2xl flex items-center justify-center mb-8 transform group-hover:-rotate-12 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-primary-fixed-variant" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h3 class="text-xl font-bold mb-4 font-headline">Curation Excellence</h3>
+<p class="text-on-surface-variant leading-relaxed">Quality over quantity. We only offer a limited number of tours to ensure every detail is polished to perfection.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-20 h-20 bg-tertiary-fixed rounded-2xl flex items-center justify-center mb-8 transform group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-4xl text-on-tertiary-fixed-variant" data-icon="diversity_1">diversity_1</span>
+</div>
+<h3 class="text-xl font-bold mb-4 font-headline">Local Partnership</h3>
+<p class="text-on-surface-variant leading-relaxed">We work directly with local guides, ensuring authentic experiences and fair wages for those who know the land best.</p>
+</div>
+</div>
+</section>
+<!-- Meet the Team -->
+<section class="py-24 bg-surface-container-highest/30">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-4xl font-black font-headline tracking-tight mb-4">The Concierges</h2>
+<p class="text-on-surface-variant">The minds behind your next great adventure.</p>
+</div>
+<button class="hidden md:block px-6 py-3 border border-outline-variant rounded-full font-label font-bold text-sm hover:bg-surface-container transition-colors uppercase tracking-widest">Join Our Team</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Team Member 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group border border-transparent hover:border-primary/20 transition-all shadow-sm">
+<div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a man in a blazer with a confident expression, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqm9XOOwHt73GExhRpZrOkZ42hGbR_UOS28klL4wUTNh8iCNGluG__5vIHWDNO3K1_2TAAfwTMeSJBXCMVNCtp-iSP3tj8OuXOXpa-VtKPRMohw9YPWiAzP-EbSzEoBDKU_H0nz09UbcrU7C_PIIMI58wbXAjymqnIRilXYF_uXPqQvxAmiEgDjgmmEnAZ_vgxzXTRWJbQGWxhNUQ14CwZABb3Mtg25RDhdJsftsQOsOFcqEcymBVV_e32fpcNlIY7jJdM8-wbiQ"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline mb-1">Elias Thorne</h4>
+<p class="text-xs font-label uppercase tracking-widest text-primary font-bold mb-4">Founder &amp; CEO</p>
+<p class="text-sm text-on-surface-variant line-clamp-2">Former mountaineer with a passion for architectural history.</p>
+</div>
+</div>
+<!-- Team Member 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group border border-transparent hover:border-primary/20 transition-all shadow-sm">
+<div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a woman with a warm smile, business casual attire, natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMzUwbVnHFKcFYHgpiNkuSUDysuZVVmLoV7wcKyYK9CvPTjgYOPsGSLCDU_1D53xs36M89mgcfoSD-qC8dnVUCWpHaYWWvXuvwmSHFZ1qfhi0mivorYz6rIWy6xKd9P8biPZWb1jx8zFiyn3znjqdE9kZEjYgdu9B6hN-t2e1N9mv-g8j_SK_P9nr4ynD4z12AxbxZzVIQ70p21IeTIfq37iBncIMJiKRZoYt1XadCIhv4zb2fO7c-qa0Qaz60_1BckIlYOHc4Dg"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline mb-1">Sarah Chen</h4>
+<p class="text-xs font-label uppercase tracking-widest text-primary font-bold mb-4">Head of Experience</p>
+<p class="text-sm text-on-surface-variant line-clamp-2">Has visited 84 countries and counting. Specialist in Asian cuisine tours.</p>
+</div>
+</div>
+<!-- Team Member 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group border border-transparent hover:border-primary/20 transition-all shadow-sm">
+<div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="man with beard in casual dress shirt, looking thoughtfully off camera, high-end editorial headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaKuAyRADzWbIKERDQMXiOvs_c1R5norOu98Iyb1a3iV32FwyqnIhA6O8ljtuj0kPeljkIWiF4VRUm4FsfS1-WdZq8Vo2iJjkXe23MwZ1dZOWq1HqP_nkoDqwplY1CIth_rwjV4tZszPSl-B-ZmTB7VKcmdCgJ4uBAPD75jJ2xjZlTeAGJ2AyWdPqrtV5GsMPrhAuuA9u1qhOR1dmNnjI0cjsDFKc2lPvHVLorLJ1xP_6aTaINLdoDrUaOfck87ULt4jOCAgBzqQ"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline mb-1">Marcus Vane</h4>
+<p class="text-xs font-label uppercase tracking-widest text-primary font-bold mb-4">Sustainability Lead</p>
+<p class="text-sm text-on-surface-variant line-clamp-2">Ensuring our impact is restorative, not just neutral.</p>
+</div>
+</div>
+<!-- Team Member 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden group border border-transparent hover:border-primary/20 transition-all shadow-sm">
+<div class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+<img class="w-full h-full object-cover" data-alt="woman with glasses smiling, professional environment, clean minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_o2lEkmW0teatFO4LcVUNRGUXJ6aCpQikQYoMBTqgQiIwZR4re_P4xZI96nkF5oohAy08HGJu6WMFDWo8vy0l1w2Dn393Z3Jk-hMQLMq9kYU-1ssVFDuh9IPSekRjbmA1cqAmjz98SIxzf5ouzgWUUTgz78xWiWBFWWgZ1YgevG5Do26gMC6TDtGw2ROCKK29H7yDtBQIeHg-5fys5jP6yFL1TggLarzSmaY7jYn-i4CJMrnCgNu-I3-50SlbbtJ2Ty0mjS99Pw"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline mb-1">Elena Rossi</h4>
+<p class="text-xs font-label uppercase tracking-widest text-primary font-bold mb-4">Lead Concierge</p>
+<p class="text-sm text-on-surface-variant line-clamp-2">Expert in high-end European travel and luxury logistics.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8">
+<div class="max-w-5xl mx-auto rounded-3xl overflow-hidden relative bg-primary-container text-white p-12 md:p-24 text-center">
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1501785888041-af3ef285b470')] bg-cover bg-center opacity-20 mix-blend-overlay" data-alt="majestic alpine scenery with reflection in a crystal clear lake"></div>
+<div class="relative z-10">
+<h2 class="text-4xl md:text-5xl font-extrabold font-headline mb-8 tracking-tight">Ready to start your next chapter?</h2>
+<p class="text-xl mb-12 max-w-2xl mx-auto opacity-90 font-light">Join us on an expedition beyond the ordinary. Your horizon is waiting.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="px-10 py-4 bg-tertiary text-white rounded-full font-bold shadow-lg hover:scale-105 transition-transform">Explore All Tours</button>
+<button class="px-10 py-4 glass-panel text-on-surface rounded-full font-bold hover:bg-white transition-all">Talk to a Concierge</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-900 w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-bold text-cyan-900 dark:text-cyan-100 font-headline mb-6">HorizonTours</div>
+<p class="text-slate-500 dark:text-slate-400 font-body text-sm leading-relaxed max-w-xs">
+                    Redefining luxury travel through intentional discovery and cultural immersion.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold text-cyan-800 dark:text-cyan-400 text-sm uppercase tracking-widest">Explore</h4>
+<a class="text-slate-500 dark:text-slate-400 text-sm hover:underline underline-offset-4" href="#">Sitemap</a>
+<a class="text-slate-500 dark:text-slate-400 text-sm hover:underline underline-offset-4" href="#">Socials</a>
+<a class="text-slate-500 dark:text-slate-400 text-sm hover:underline underline-offset-4" href="#">Newsletter</a>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="font-headline font-bold text-cyan-800 dark:text-cyan-400 text-sm uppercase tracking-widest">Connect</h4>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer" data-icon="public">public</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer" data-icon="mail">mail</span>
+<span class="material-symbols-outlined text-slate-500 hover:text-primary cursor-pointer" data-icon="phone">phone</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 font-body text-sm">© 2024 HorizonTours. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>

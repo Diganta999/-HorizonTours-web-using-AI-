@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HorizonTours | Admin Panel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#67daff",
+                        "primary-fixed": "#c1e8ff",
+                        "on-primary-fixed": "#001e2b",
+                        "on-tertiary-fixed-variant": "#70371d",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#056687",
+                        "on-primary-container": "#fbfcff",
+                        "outline": "#717786",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#2e7c9e",
+                        "on-secondary-fixed-variant": "#004e60",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e9e8ea",
+                        "tertiary-container": "#a76345",
+                        "tertiary": "#8a4b2f",
+                        "on-surface": "#1b1c1e",
+                        "surface-container": "#efedf0",
+                        "on-error-container": "#93000a",
+                        "secondary": "#00677f",
+                        "on-background": "#1b1c1e",
+                        "surface-container-low": "#f5f3f5",
+                        "on-secondary-container": "#005e74",
+                        "error": "#ba1a1a",
+                        "surface": "#faf9fb",
+                        "surface-bright": "#faf9fb",
+                        "primary-fixed-dim": "#88cff5",
+                        "inverse-primary": "#88cff5",
+                        "secondary-fixed-dim": "#60d4f9",
+                        "on-primary-fixed-variant": "#004d67",
+                        "outline-variant": "#c1c6d7",
+                        "secondary-fixed": "#b6ebff",
+                        "surface-container-highest": "#e3e2e4",
+                        "surface-dim": "#dbd9dc",
+                        "on-tertiary-container": "#fffbff",
+                        "background": "#faf9fb",
+                        "inverse-surface": "#2f3032",
+                        "on-surface-variant": "#414754",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#360f00",
+                        "tertiary-fixed-dim": "#ffb597",
+                        "surface-variant": "#e3e2e4",
+                        "primary": "#006384",
+                        "inverse-on-surface": "#f2f0f3",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#001f28",
+                        "tertiary-fixed": "#ffdbcd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #faf9fb;
+        }
+        /* Hide sidebar when embedded in Next.js app */
+        aside[class*="fixed left-0"] {
+            display: none !important;
+        }
+        main.md\:ml-64,
+        main[class*="md:ml-64"] {
+            margin-left: 0 !important;
+        }
+        body {
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+<body class="text-on-surface">
+<div class="flex min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 h-screen w-64 border-r border-slate-200/20 bg-slate-50/60 dark:bg-slate-950/60 backdrop-blur-2xl flex flex-col p-4 z-40">
+<div class="mb-8 px-4 py-2">
+<h1 class="text-lg font-bold text-cyan-900 dark:text-white tracking-tight">Admin Panel</h1>
+<p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold mt-1">The Digital Concierge</p>
+</div>
+<nav class="flex-1 space-y-1">
+<!-- Dashboard Active -->
+<a class="flex items-center gap-3 px-4 py-3 bg-cyan-100/50 dark:bg-cyan-900/30 text-cyan-900 dark:text-cyan-100 rounded-lg font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-medium text-sm transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="event_available">event_available</span>
+<span>My Bookings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-medium text-sm transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="analytics">analytics</span>
+<span>Tour Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-medium text-sm transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="group">group</span>
+<span>Team Management</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-medium text-sm transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-outline-variant/10">
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-gradient-to-br from-primary to-primary-container text-white font-semibold text-sm shadow-lg shadow-primary/20 hover:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+<span>New Tour</span>
+</button>
+<div class="mt-6 flex items-center gap-3 px-2">
+<img alt="User Profile" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container-highest" data-alt="close-up portrait of a professional male travel consultant with a friendly expression in a bright studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLdgDiSuCBSQPglmb8K8ky14A9uoDoe7xzqaS2LvHP3NpJEV59r-wAW9usrmlfEoh7sHr1sMz6yoikm2IXKOEm0KuP496K32cgjFd5HaWCaku9upAEqVN3bGKeftEaIf51F59sZHWKK_6Hg4PBsojcRf1nfJC6NWZE7KWe3PbvllduMxVbM9-SyULqaPlDXxR4ZT9dofc5MgqLcXCBRse4rgoRBd_PwSuDmfz5pLP6xsUwnRESlndN9rU97bLqmhzrCN_Q_ZKCvg"/>
+<div>
+<p class="text-xs font-bold text-on-surface">Alex Horizon</p>
+<p class="text-[10px] text-on-surface-variant">Senior Curator</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-64 p-8 bg-surface">
+<!-- Header Section -->
+<header class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-3xl font-extrabold text-on-surface tracking-tight font-headline">Welcome back, Alex</h2>
+<p class="text-on-surface-variant mt-1">Here is what's happening with your curated tours today.</p>
+</div>
+<div class="flex gap-4">
+<div class="flex -space-x-3">
+<img alt="User" class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="portrait of a smiling woman outdoors in soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr7JWOAmaGRTYMb1m-VnTqVYgcWPeMSDALK98s7hc553G_4RI1GG0VBpwMRG1cvvdBOXmnLbdfHykR5tRbSWmzunf8DB-88SDo5hsli-w4zLNcBcm4kvhmyf8_-tP8Hzjywd4DMbS9c6mx11fPHgnWAciReQ2NPSHFlgQWnLAKi-GZX91UKrCYlUM55ETMyXlODBk-X6Sww63iH9TQtwiaFg7P4T1iSKveceZObTpSYBJfW3WErjhH700rj8npnlWuoAm0Fl-r6g"/>
+<img alt="User" class="w-8 h-8 rounded-full border-2 border-surface object-cover" data-alt="portrait of a man with glasses smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaVH_n0be0K7YglprRc7dxzFXxuczUCud5axxuzvURI1s_F4XoG6kIp9uwxON7G_Pr0RCMcn7RrgQPRb90p6iLGYHRpKLMHb0eo1c4TV0BTJrDeo_aS6RoUoXoMQ640zr3n6oHznUaRbQas96VGIoEMIICuz5ZdLPu4w8J3ateLDfQRwKNnTD_xT8j-MooyBD-IkGSoMw-eHRd0EruseZnt0ghxvDJebrnnKvBdvwsYmi34yCzaaHgmQ5_3bhb-ek1Y5h-zTMK5g"/>
+<div class="w-8 h-8 rounded-full border-2 border-surface bg-surface-container-highest flex items-center justify-center text-[10px] font-bold text-on-surface-variant">+12</div>
+</div>
+</div>
+</header>
+<!-- Bento Grid Overview -->
+<div class="grid grid-cols-12 gap-6 mb-10">
+<!-- Active Booking Card 1 -->
+<div class="col-span-12 md:col-span-4 bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary/5 rounded-bl-full transition-transform group-hover:scale-110"></div>
+<div class="flex justify-between items-start mb-6">
+<div class="p-2 bg-primary-fixed rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="beach_access">beach_access</span>
+</div>
+<span class="text-label-md font-bold text-primary text-sm">ACTIVE</span>
+</div>
+<h3 class="font-bold text-lg mb-1">Amalfi Coast Escape</h3>
+<p class="text-sm text-on-surface-variant mb-4">Departure: Oct 24, 2024</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-on-surface-variant" data-icon="group">group</span>
+<span class="text-xs text-on-surface-variant">14/15 Booked</span>
+</div>
+<button class="text-primary font-bold text-xs flex items-center gap-1 group">
+                            Details <span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Active Booking Card 2 -->
+<div class="col-span-12 md:col-span-4 bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-tertiary/5 rounded-bl-full transition-transform group-hover:scale-110"></div>
+<div class="flex justify-between items-start mb-6">
+<div class="p-2 bg-tertiary-fixed rounded-lg">
+<span class="material-symbols-outlined text-tertiary" data-icon="landscape">landscape</span>
+</div>
+<span class="text-label-md font-bold text-tertiary text-sm">URGENT</span>
+</div>
+<h3 class="font-bold text-lg mb-1">Swiss Alps Retreat</h3>
+<p class="text-sm text-on-surface-variant mb-4">Departure: Nov 12, 2024</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-on-surface-variant" data-icon="group">group</span>
+<span class="text-xs text-on-surface-variant">08/10 Booked</span>
+</div>
+<button class="text-primary font-bold text-xs flex items-center gap-1 group">
+                            Details <span class="material-symbols-outlined text-xs group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Stats Summary -->
+<div class="col-span-12 md:col-span-4 bg-primary-container text-white rounded-xl p-6 shadow-lg shadow-primary/10 relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]" data-icon="trending_up">trending_up</span>
+</div>
+<p class="text-xs font-bold uppercase tracking-widest text-primary-fixed/80">Monthly Revenue</p>
+<h3 class="text-4xl font-black mt-2 mb-4">$42,850.00</h3>
+<div class="flex items-center gap-2 text-xs font-bold text-secondary-fixed">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_upward">arrow_upward</span>
+<span>+12.4% from last month</span>
+</div>
+</div>
+</div>
+<!-- Booking History & Profile Settings Section -->
+<div class="grid grid-cols-12 gap-8">
+<!-- Booking History Table -->
+<div class="col-span-12 lg:col-span-8">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-bold tracking-tight">Recent Bookings</h3>
+<button class="text-xs font-bold text-primary flex items-center gap-1">View All <span class="material-symbols-outlined text-xs" data-icon="open_in_new">open_in_new</span></button>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<table class="w-full text-left">
+<thead>
+<tr class="border-b border-outline-variant/10 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">
+<th class="px-6 py-4">Client</th>
+<th class="px-6 py-4">Tour Destination</th>
+<th class="px-6 py-4">Status</th>
+<th class="px-6 py-4">Amount</th>
+<th class="px-6 py-4"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/5">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-xs font-bold">EM</div>
+<span class="text-sm font-semibold">Elena Markova</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Santorini Sunset</td>
+<td class="px-6 py-4">
+<span class="px-3 py-1 rounded-full bg-green-100 text-green-700 text-[10px] font-bold uppercase tracking-tight">Confirmed</span>
+</td>
+<td class="px-6 py-4 text-sm font-bold">$2,450</td>
+<td class="px-6 py-4 text-right">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="more_vert">more_vert</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-xs font-bold">JD</div>
+<span class="text-sm font-semibold">John Doe</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Kyoto Temples</td>
+<td class="px-6 py-4">
+<span class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-[10px] font-bold uppercase tracking-tight">Pending</span>
+</td>
+<td class="px-6 py-4 text-sm font-bold">$3,100</td>
+<td class="px-6 py-4 text-right">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="more_vert">more_vert</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-xs font-bold">SK</div>
+<span class="text-sm font-semibold">Sarah Klein</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm">Iceland Glacier</td>
+<td class="px-6 py-4">
+<span class="px-3 py-1 rounded-full bg-red-100 text-red-700 text-[10px] font-bold uppercase tracking-tight">Cancelled</span>
+</td>
+<td class="px-6 py-4 text-sm font-bold">$4,200</td>
+<td class="px-6 py-4 text-right">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="more_vert">more_vert</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Profile Settings Widget -->
+<div class="col-span-12 lg:col-span-4">
+<h3 class="text-xl font-bold tracking-tight mb-6">Profile Curator</h3>
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm text-center">
+<div class="relative w-32 h-32 mx-auto mb-6 group">
+<img alt="Avatar" class="w-full h-full rounded-full object-cover border-4 border-surface shadow-md" data-alt="close-up portrait of a professional male travel consultant with a friendly expression in a bright studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8QUz89_u4kY7rKUIeS8VM0XhKj_6_cuEXTU5NsiuriFAjEmt3WnqrqvU5PFcwOXRQuTFPXjI7q_DQ2GsZHaazJ7ga-5SNPytZF4MvvYBkFs889eFst8pWR3lnXObroV-EjtJUSS3Wq6aUhXp-yI9_bp9dW53-krZvsujr2P1t31uj45LgiUYCSmC8i3KDoJV5g4H4Epneo3_AcW75hZAe4nag5eF_r2K0vwbuyZywIyZ4h-6e7XPO_qir4EAIVxtMup9QvhJdug"/>
+<label class="absolute bottom-1 right-1 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center cursor-pointer shadow-lg hover:scale-110 transition-transform" for="avatar-upload">
+<span class="material-symbols-outlined text-sm" data-icon="photo_camera">photo_camera</span>
+</label>
+<input class="hidden" id="avatar-upload" type="file"/>
+</div>
+<h4 class="font-extrabold text-xl text-on-surface">Alex Horizon</h4>
+<p class="text-sm text-on-surface-variant mb-6">alex.curator@horizontours.com</p>
+<div class="space-y-4 text-left">
+<div class="p-4 bg-surface-container-low rounded-lg">
+<label class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest block mb-1">Assigned Region</label>
+<p class="text-sm font-semibold text-on-surface">Southern Europe &amp; Alps</p>
+</div>
+<div class="p-4 bg-surface-container-low rounded-lg">
+<label class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest block mb-1">Language Proficiency</label>
+<div class="flex gap-2 mt-1">
+<span class="px-2 py-0.5 bg-primary-fixed text-primary text-[10px] font-bold rounded">EN</span>
+<span class="px-2 py-0.5 bg-primary-fixed text-primary text-[10px] font-bold rounded">IT</span>
+<span class="px-2 py-0.5 bg-primary-fixed text-primary text-[10px] font-bold rounded">FR</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-3 text-sm font-bold text-primary border border-primary/20 rounded-full hover:bg-primary/5 transition-colors">
+                            Update Preferences
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="ml-64 bg-slate-100 dark:bg-slate-900 w-[calc(100%-16rem)] py-12 px-8 border-t border-outline-variant/5">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto font-plus-jakarta text-sm">
+<div class="space-y-4">
+<span class="text-lg font-bold text-cyan-900 dark:text-cyan-100">HorizonTours</span>
+<p class="text-slate-500 dark:text-slate-400">© 2024 HorizonTours. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h5 class="font-bold text-cyan-800 dark:text-cyan-400">Navigation</h5>
+<a class="text-slate-500 dark:text-slate-400 hover:underline underline-offset-4" href="#">Sitemap</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline underline-offset-4" href="#">Socials</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline underline-offset-4" href="#">Newsletter</a>
+</div>
+<div class="space-y-4">
+<h5 class="font-bold text-cyan-800 dark:text-cyan-400">System Status</h5>
+<div class="flex items-center gap-2 text-green-600 font-semibold">
+<span class="w-2 h-2 rounded-full bg-green-600"></span>
+<span>All services operational</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

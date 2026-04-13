@@ -24,3 +24,51 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ===== HIDE EMBEDDED NAVBARS IN IFRAMES ===== */
+
+/* Hide fixed top navbars from embedded HTML pages */
+iframe nav[class*="fixed top-0"],
+iframe header[class*="fixed top-0"],
+iframe nav.fixed.top-0,
+iframe header.fixed.top-0 {
+  display: none !important;
+}
+
+/* Hide sidebars from admin/dashboard pages */
+iframe aside[class*="fixed left-0"],
+iframe aside.fixed.left-0 {
+  display: none !important;
+}
+
+/* Hide sticky headers */
+iframe header[class*="sticky top-0"],
+iframe header.sticky.top-0 {
+  display: none !important;
+}
+
+/* Adjust main content margins when sidebars/headers are hidden */
+iframe main.md\:ml-64,
+iframe main[class*="md:ml-64"] {
+  margin-left: 0 !important;
+}
+
+iframe main.flex-1,
+iframe main[class*="flex-1 md:ml-64"] {
+  margin-left: 0 !important;
+}
+
+/* Remove padding that nav would normally create */
+iframe body {
+  padding-top: 0 !important;
+}
+
+iframe main {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* Ensure content takes full width when nav is hidden */
+iframe main[style*="margin-left"] {
+  margin-left: 0 !important;
+}

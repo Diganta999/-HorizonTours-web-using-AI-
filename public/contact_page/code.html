@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact HorizonTours | The Digital Concierge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#67daff",
+                    "primary-fixed": "#c1e8ff",
+                    "on-primary-fixed": "#001e2b",
+                    "on-tertiary-fixed-variant": "#70371d",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#056687",
+                    "on-primary-container": "#fbfcff",
+                    "outline": "#717786",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#2e7c9e",
+                    "on-secondary-fixed-variant": "#004e60",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e9e8ea",
+                    "tertiary-container": "#a76345",
+                    "tertiary": "#8a4b2f",
+                    "on-surface": "#1b1c1e",
+                    "surface-container": "#efedf0",
+                    "on-error-container": "#93000a",
+                    "secondary": "#00677f",
+                    "on-background": "#1b1c1e",
+                    "surface-container-low": "#f5f3f5",
+                    "on-secondary-container": "#005e74",
+                    "error": "#ba1a1a",
+                    "surface": "#faf9fb",
+                    "surface-bright": "#faf9fb",
+                    "primary-fixed-dim": "#88cff5",
+                    "inverse-primary": "#88cff5",
+                    "secondary-fixed-dim": "#60d4f9",
+                    "on-primary-fixed-variant": "#004d67",
+                    "outline-variant": "#c1c6d7",
+                    "secondary-fixed": "#b6ebff",
+                    "surface-container-highest": "#e3e2e4",
+                    "surface-dim": "#dbd9dc",
+                    "on-tertiary-container": "#fffbff",
+                    "background": "#faf9fb",
+                    "inverse-surface": "#2f3032",
+                    "on-surface-variant": "#414754",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#360f00",
+                    "tertiary-fixed-dim": "#ffb597",
+                    "surface-variant": "#e3e2e4",
+                    "primary": "#006384",
+                    "inverse-on-surface": "#f2f0f3",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#001f28",
+                    "tertiary-fixed": "#ffdbcd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        /* Hide nav when embedded in Next.js app */
+        nav[class*="fixed top-0"] {
+            display: none !important;
+        }
+        body {
+            padding-top: 0 !important;
+        }
+        main, header {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black text-cyan-900 dark:text-cyan-100 tracking-tight font-headline">HorizonTours</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-600 dark:text-slate-400 font-plus-jakarta font-bold tracking-tight hover:text-cyan-600 transition-colors duration-300" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-plus-jakarta font-bold tracking-tight hover:text-cyan-600 transition-colors duration-300" href="#">Tours</a>
+<a class="text-slate-600 dark:text-slate-400 font-plus-jakarta font-bold tracking-tight hover:text-cyan-600 transition-colors duration-300" href="#">About</a>
+<a class="text-cyan-700 dark:text-cyan-400 border-b-2 border-cyan-700 dark:border-cyan-400 pb-1 font-plus-jakarta font-bold tracking-tight" href="#">Contact</a>
+</div>
+<div class="flex gap-4 items-center">
+<button class="material-symbols-outlined text-slate-600 hover:scale-95 transition-transform" data-icon="dark_mode">dark_mode</button>
+<div class="hidden sm:flex gap-3">
+<button class="px-5 py-2 text-sm font-label font-semibold text-cyan-800 hover:text-cyan-600">Login</button>
+<button class="px-5 py-2 text-sm font-label font-semibold bg-gradient-to-br from-primary to-primary-container text-white rounded-full shadow-lg shadow-primary/20 hover:scale-95 transition-transform">Register</button>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-24 min-h-screen">
+<!-- Hero Header -->
+<header class="relative h-[409px] min-h-[300px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-75" data-alt="misty morning sunrise over calm turquoise ocean waters with soft pastel pink and orange clouds reflecting on the surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI4fkXu9y7u94iX7s-lYu-NVMVxFrNZ2v7cBAFuCeH1X27MJ-2cZOgp0pgibK2GSw3ML0cFkosfT4gvIFt4ny0kqWgAtcaLu0wn3eonHXfjVfBgeRZh2RQo2KYxeZvh2mVes2yJZEMZ3LVUmjUh6Ra8bZ8hlrySyOxH5wQ2QeZXBSOkBO2Xw18Pws6zoywfSO04vxB7Q1warmr9XzA2Ntg0OQePRRo6NmtFNvhuViBmY4AP2wIHLpMIHrdPtFD4qZ10wzPOEYh_w"/>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-white tracking-tighter leading-tight mb-4">
+                        Get in Touch
+                    </h1>
+<p class="text-xl text-white/90 font-medium max-w-lg leading-relaxed">
+                        Your journey begins with a conversation. Let our experts curate your next unforgettable escape.
+                    </p>
+</div>
+</div>
+</header>
+<!-- Contact Section -->
+<section class="max-w-7xl mx-auto px-8 py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left Side: Contact Form -->
+<div class="lg:col-span-7">
+<div class="glass-panel p-8 md:p-12 rounded-xl shadow-sm border border-white/20">
+<h2 class="text-3xl font-headline font-bold text-on-surface mb-8">Send a Message</h2>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative">
+<label class="block font-label text-sm font-semibold text-on-surface-variant mb-2 ml-1">Full Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3 focus:ring-0 focus:bg-surface-container-lowest focus:border-b-2 focus:border-primary transition-all duration-300" placeholder="John Doe" type="text"/>
+</div>
+<div class="relative">
+<label class="block font-label text-sm font-semibold text-on-surface-variant mb-2 ml-1">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3 focus:ring-0 focus:bg-surface-container-lowest focus:border-b-2 focus:border-primary transition-all duration-300" placeholder="john@horizon.com" type="email"/>
+</div>
+</div>
+<div class="relative">
+<label class="block font-label text-sm font-semibold text-on-surface-variant mb-2 ml-1">Subject</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3 focus:ring-0 focus:bg-surface-container-lowest focus:border-b-2 focus:border-primary transition-all duration-300 appearance-none">
+<option>Custom Tour Inquiry</option>
+<option>Corporate Retreats</option>
+<option>Booking Support</option>
+<option>Partnership Proposal</option>
+</select>
+</div>
+<div class="relative">
+<label class="block font-label text-sm font-semibold text-on-surface-variant mb-2 ml-1">Your Message</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3 focus:ring-0 focus:bg-surface-container-lowest focus:border-b-2 focus:border-primary transition-all duration-300 resize-none" placeholder="Tell us about your dream destination..." rows="5"></textarea>
+</div>
+<button class="w-full md:w-auto px-10 py-4 bg-gradient-to-r from-primary to-primary-container text-white font-bold rounded-full shadow-xl shadow-primary/25 hover:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+                                Send Inquiry
+                                <span class="material-symbols-outlined text-xl" data-icon="send">send</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Right Side: Info & Map -->
+<div class="lg:col-span-5 space-y-12">
+<!-- Contact Cards -->
+<div class="space-y-6">
+<div class="flex gap-6 items-start group">
+<div class="w-14 h-14 shrink-0 bg-surface-container-high rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-2xl" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Global Headquarters</h3>
+<p class="text-on-surface-variant font-body leading-relaxed mt-1">
+                                    122 Horizon Plaza, Suite 400<br/>
+                                    New York, NY 10013, USA
+                                </p>
+</div>
+</div>
+<div class="flex gap-6 items-start group">
+<div class="w-14 h-14 shrink-0 bg-surface-container-high rounded-xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-2xl" data-icon="mail">mail</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Concierge Desk</h3>
+<p class="text-on-surface-variant font-body leading-relaxed mt-1">
+                                    concierge@horizontours.com<br/>
+                                    +1 (555) 000-8888
+                                </p>
+</div>
+</div>
+</div>
+<!-- Map Integration UI -->
+<div class="rounded-xl overflow-hidden aspect-video bg-surface-container-low shadow-sm border border-outline-variant/15 relative">
+<img class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="abstract minimalist map UI design with teal and grey color palette showing stylized topography and clean street lines" data-location="New York" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlrhAQngAP6LPcAm2-hYknEVzKeOxa8xa6OMLmTa5EJzk4Xp4rh6ovCaIYZ46TYZUo_SNoMUKjeSr9iBOK1qk2OzRm_t8VBEBXxZTEzgSLQBHP1VBiGRBTWYq6kxbo9katERYEtsWZU8Nl2y0zIVF-a_i0g8tYIs8Q00vQhrAC31l6paH9iIh4A8k7FV_cCJWgTVSbqVTabSw3UrL0-_nG86TSb46HN-TLo9hrirOlKSzIfmw6Zo0i__JIYMY8RLm4FkBpaUucTw"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white shadow-2xl animate-pulse">
+<span class="material-symbols-outlined" data-icon="push_pin" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 right-4 glass-panel p-3 rounded-lg flex justify-between items-center">
+<span class="text-xs font-label font-bold text-on-surface">Manhattan District</span>
+<button class="text-[10px] font-label font-bold uppercase tracking-widest text-primary flex items-center gap-1">
+                                Open Maps <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Social Links -->
+<div>
+<h4 class="font-label font-bold text-xs uppercase tracking-[0.2em] text-on-surface-variant mb-6">Connect With Us</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="language">language</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="camera">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="bg-surface-container-low py-20 px-8">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+<div class="max-w-xl text-center md:text-left">
+<h2 class="text-3xl font-headline font-extrabold text-on-surface tracking-tight mb-2">Subscribe to our horizon</h2>
+<p class="text-on-surface-variant font-body">Get seasonal curation of hidden gems and early access to bespoke travel packages.</p>
+</div>
+<div class="flex w-full md:w-auto gap-2">
+<input class="bg-surface-container-lowest border-none rounded-full px-6 py-3 min-w-[300px] focus:ring-2 focus:ring-primary/20" placeholder="Email address" type="email"/>
+<button class="bg-primary text-white font-bold px-8 py-3 rounded-full hover:bg-primary-container transition-colors">Join</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-900 w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+<div class="space-y-4">
+<div class="text-lg font-bold text-cyan-900 dark:text-cyan-100 font-headline">HorizonTours</div>
+<p class="text-slate-500 dark:text-slate-400 font-plus-jakarta text-sm leading-relaxed max-w-xs">
+                    Curating the world's most breathtaking experiences with a touch of digital elegance.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-4">
+<h4 class="text-cyan-800 dark:text-cyan-400 font-semibold font-plus-jakarta text-sm">Quick Links</h4>
+<ul class="space-y-2 text-slate-500 dark:text-slate-400 text-sm">
+<li><a class="hover:underline underline-offset-4" href="#">Sitemap</a></li>
+<li><a class="hover:underline underline-offset-4" href="#">Destinations</a></li>
+<li><a class="hover:underline underline-offset-4" href="#">Tours</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-cyan-800 dark:text-cyan-400 font-semibold font-plus-jakarta text-sm">Community</h4>
+<ul class="space-y-2 text-slate-500 dark:text-slate-400 text-sm">
+<li><a class="hover:underline underline-offset-4" href="#">Socials</a></li>
+<li><a class="hover:underline underline-offset-4" href="#">Newsletter</a></li>
+<li><a class="hover:underline underline-offset-4" href="#">Travel Blog</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:items-end justify-between">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-cyan-800" data-icon="public">public</span>
+<span class="material-symbols-outlined text-cyan-800" data-icon="verified">verified</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 font-plus-jakarta text-sm md:text-right mt-8 md:mt-0">
+                    © 2024 HorizonTours. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#67daff",
+                        "primary-fixed": "#c1e8ff",
+                        "on-primary-fixed": "#001e2b",
+                        "on-tertiary-fixed-variant": "#70371d",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#056687",
+                        "on-primary-container": "#fbfcff",
+                        "outline": "#717786",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#2e7c9e",
+                        "on-secondary-fixed-variant": "#004e60",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e9e8ea",
+                        "tertiary-container": "#a76345",
+                        "tertiary": "#8a4b2f",
+                        "on-surface": "#1b1c1e",
+                        "surface-container": "#efedf0",
+                        "on-error-container": "#93000a",
+                        "secondary": "#00677f",
+                        "on-background": "#1b1c1e",
+                        "surface-container-low": "#f5f3f5",
+                        "on-secondary-container": "#005e74",
+                        "error": "#ba1a1a",
+                        "surface": "#faf9fb",
+                        "surface-bright": "#faf9fb",
+                        "primary-fixed-dim": "#88cff5",
+                        "inverse-primary": "#88cff5",
+                        "secondary-fixed-dim": "#60d4f9",
+                        "on-primary-fixed-variant": "#004d67",
+                        "outline-variant": "#c1c6d7",
+                        "secondary-fixed": "#b6ebff",
+                        "surface-container-highest": "#e3e2e4",
+                        "surface-dim": "#dbd9dc",
+                        "on-tertiary-container": "#fffbff",
+                        "background": "#faf9fb",
+                        "inverse-surface": "#2f3032",
+                        "on-surface-variant": "#414754",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#360f00",
+                        "tertiary-fixed-dim": "#ffb597",
+                        "surface-variant": "#e3e2e4",
+                        "primary": "#006384",
+                        "inverse-on-surface": "#f2f0f3",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#001f28",
+                        "tertiary-fixed": "#ffdbcd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(250, 249, 251, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        /* Hide nav when embedded in Next.js app */
+        body {
+            padding-top: 0 !important;
+        }
+        main {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation (Contextual Suppression Logic: Hidden as this is a focused task) -->
+<!-- Per instructions, suppress nav for focused tasks/checkout -->
+<main class="min-h-screen relative flex items-center justify-center p-4 md:p-8 overflow-hidden">
+<!-- Abstract Background Element -->
+<div class="absolute inset-0 z-0">
+<div class="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] rounded-full bg-primary-container/10 blur-[120px]"></div>
+<div class="absolute bottom-[-5%] left-[-5%] w-[400px] h-[400px] rounded-full bg-tertiary/10 blur-[100px]"></div>
+</div>
+<div class="relative z-10 w-full max-w-6xl">
+<!-- Header Brand Anchor -->
+<div class="flex items-center justify-between mb-8 px-4">
+<div class="flex flex-col">
+<span class="text-2xl font-black font-headline tracking-tighter text-primary">HorizonTours</span>
+<span class="font-label text-xs uppercase tracking-[0.2em] text-on-surface-variant/60">Checkout Experience</span>
+</div>
+<div class="hidden md:flex gap-4">
+<button class="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors">Need help?</button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Main Booking Flow -->
+<div class="lg:col-span-8 flex flex-col gap-8">
+<!-- Stepper UI -->
+<div class="glass-panel p-6 rounded-xl flex justify-between items-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-[2px] bg-surface-container">
+<div class="h-full bg-primary w-1/2"></div>
+</div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary font-bold shadow-lg shadow-primary/20">1</div>
+<span class="font-label text-xs font-semibold text-primary">Traveler Info</span>
+</div>
+<div class="flex-1 h-[1px] mx-4 bg-outline-variant/30 hidden md:block"></div>
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary font-bold shadow-lg shadow-primary/20">2</div>
+<span class="font-label text-xs font-semibold text-primary">Payment</span>
+</div>
+<div class="flex-1 h-[1px] mx-4 bg-outline-variant/30 hidden md:block"></div>
+<div class="flex flex-col items-center gap-2 group opacity-40">
+<div class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-highest text-on-surface-variant font-bold">3</div>
+<span class="font-label text-xs font-semibold">Confirmation</span>
+</div>
+</div>
+<!-- Booking Form Container -->
+<div class="glass-panel p-8 md:p-10 rounded-xl">
+<div class="mb-10">
+<h1 class="text-3xl font-headline font-extrabold tracking-tight mb-2">Finalize Your Adventure</h1>
+<p class="text-on-surface-variant leading-relaxed">Fill in the details below to secure your spot on the <span class="font-bold text-primary">Santorini Sunset Expedition</span>.</p>
+</div>
+<form class="space-y-8">
+<!-- Personal Info Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label text-sm font-semibold text-on-surface-variant ml-1" for="full-name">Full Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3.5 focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all outline-none text-on-surface" id="full-name" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-sm font-semibold text-on-surface-variant ml-1" for="email">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-3.5 focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all outline-none text-on-surface" id="email" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<!-- Traveler & Date Selection -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+<div class="space-y-2">
+<label class="font-label text-sm font-semibold text-on-surface-variant ml-1">Number of Travelers</label>
+<div class="flex items-center gap-4 bg-surface-container-low rounded-lg p-2 w-max">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface hover:bg-primary-fixed transition-colors" type="button">
+<span class="material-symbols-outlined text-xl">remove</span>
+</button>
+<span class="w-12 text-center font-bold text-lg">2</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-on-primary" type="button">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label text-sm font-semibold text-on-surface-variant ml-1">Preferred Date</label>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<div class="flex justify-between items-center mb-4">
+<span class="font-bold text-sm">October 2024</span>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-sm cursor-pointer opacity-50">chevron_left</span>
+<span class="material-symbols-outlined text-sm cursor-pointer">chevron_right</span>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-[10px] font-label font-bold text-on-surface-variant/40 mb-2">
+<span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-xs font-medium">
+<span class="py-1 opacity-20">28</span><span class="py-1 opacity-20">29</span><span class="py-1 opacity-20">30</span>
+<span class="py-1 hover:bg-primary-fixed rounded-md cursor-pointer">1</span>
+<span class="py-1 hover:bg-primary-fixed rounded-md cursor-pointer">2</span>
+<span class="py-1 bg-tertiary text-on-tertiary rounded-md font-bold shadow-md shadow-tertiary/30">3</span>
+<span class="py-1 hover:bg-primary-fixed rounded-md cursor-pointer">4</span>
+<span class="py-1 hover:bg-primary-fixed rounded-md cursor-pointer">5</span>
+<span class="py-1 hover:bg-primary-fixed rounded-md cursor-pointer">6</span>
+<span class="py-1 hover:bg-primary-fixed rounded-md cursor-pointer">7</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Payment Section -->
+<div class="space-y-6 pt-6 border-t border-outline-variant/10">
+<div class="flex justify-between items-end">
+<h3 class="font-headline font-bold text-lg">Payment Details</h3>
+<div class="flex gap-2 opacity-60">
+<span class="material-symbols-outlined" title="Visa">credit_card</span>
+<span class="material-symbols-outlined" title="Mastercard">payments</span>
+<span class="material-symbols-outlined" title="Apple Pay">contactless</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="relative">
+<label class="absolute left-4 top-2 text-[10px] font-bold uppercase tracking-wider text-on-surface-variant/60 font-label">Card Number</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 pt-6 pb-2 focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all outline-none" placeholder="•••• •••• •••• 4242" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="relative">
+<label class="absolute left-4 top-2 text-[10px] font-bold uppercase tracking-wider text-on-surface-variant/60 font-label">Expiry</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 pt-6 pb-2 focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all outline-none" placeholder="MM/YY" type="text"/>
+</div>
+<div class="relative">
+<label class="absolute left-4 top-2 text-[10px] font-bold uppercase tracking-wider text-on-surface-variant/60 font-label">CVV</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 pt-6 pb-2 focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all outline-none" placeholder="•••" type="password"/>
+</div>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+<!-- Price Breakdown Sidebar -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<!-- Tour Brief Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-xl shadow-on-surface/5 border border-outline-variant/5">
+<div class="h-40 bg-cover bg-center relative" data-alt="white washed buildings of Oia Santorini at sunset with deep blue sea and warm orange sky background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBiiPiIkOPVuy6m5XLMLDlzmOLUk19BK_GSArYqtCMZ7Vnke5qGU6J-rRKvvPW2h9OEcSdYEUM1Wuh-ePDjUJbHhwoY52kteG7GDENVy8971SrkDyVt_RdVyxNGX8qtjgs1ssu-7zzXFvmxUcGbHAGFVkmqPorlN2ee489L1UfUcL_OoeiyoXFPwbUSCuFRcDz9aTtJcDKinqkIOQlL2gKNr3c9nMmkgohSthV7fLCd-GnKmT4yY-njPsI4KGjxn4kEgxLKDPntRw')">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<span class="bg-tertiary/90 text-on-tertiary text-[10px] font-bold uppercase px-2 py-0.5 rounded-full mb-2 inline-block font-label">Private Tour</span>
+<h4 class="text-white font-headline font-bold">Santorini Sunset Expedition</h4>
+</div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex items-center gap-3 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-primary text-lg">calendar_month</span>
+<span>Thursday, Oct 3rd, 2024</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-primary text-lg">group</span>
+<span>2 Travelers</span>
+</div>
+</div>
+</div>
+<!-- Price Breakdown Card -->
+<div class="glass-panel p-8 rounded-xl border border-white/40">
+<h3 class="font-headline font-bold text-lg mb-6">Price Summary</h3>
+<div class="space-y-4 font-label">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Adult (x2)</span>
+<span class="font-bold">$240.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Service Fee (5%)</span>
+<span class="font-bold">$12.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">Tax &amp; Insurance</span>
+<span class="font-bold">$18.50</span>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/10 flex justify-between items-baseline">
+<span class="font-bold text-on-surface">Total</span>
+<div class="text-right">
+<span class="text-2xl font-headline font-black text-primary">$270.50</span>
+<p class="text-[10px] text-on-surface-variant/60 font-medium">All inclusive price</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 bg-gradient-to-r from-primary to-primary-container text-on-primary py-4 rounded-full font-bold shadow-lg shadow-primary/25 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2">
+<span>Confirm Booking</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+<div class="mt-6 flex items-center justify-center gap-2 text-[10px] text-on-surface-variant/40 font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-xs">lock</span>
+<span>Secure SSL Encrypted</span>
+</div>
+</div>
+<!-- Testimonial Small -->
+<div class="bg-surface-container-high/30 p-4 rounded-xl flex items-center gap-4">
+<img alt="Reviewer" class="w-10 h-10 rounded-full object-cover" data-alt="portrait of a smiling young woman with warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKdAVTxqbrVMC8fggjS4RU6yes2jdvEfUxumwi4iosbyY76Gj_xJ-QyzF9rpp3vVxvZqsbkFitwfSwznTyBgN6zbp_PQdHDD0pP0w3qpDAZ359du3sn-_UQQMjZC8rmtvb-sZ-pkQxUF7GyeFc9-ilMg1W-3wGfL_1-rDcunOcc8H3U77gcOwEXAo1IlaO0W-nFPALF17hgc0wfamJYgjroCJ1ztQq3EdXfjFHSzSLyzo_9usOLzydimqRDkxqA32kzk26xT5WPg"/>
+<p class="text-[11px] leading-relaxed italic text-on-surface-variant">"The most seamless booking experience I've ever had for a luxury tour." — Sarah M.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Area (Contextual: Minimal Copyright for Focused Page) -->
+<footer class="py-8 text-center text-[10px] font-label font-medium uppercase tracking-[0.3em] text-on-surface-variant/40">
+        © 2024 HorizonTours. Protected by secure transaction protocols.
+    </footer>
+</body></html>

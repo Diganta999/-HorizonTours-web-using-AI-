@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HorizonTours Admin - The Digital Concierge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#67daff",
+                    "primary-fixed": "#c1e8ff",
+                    "on-primary-fixed": "#001e2b",
+                    "on-tertiary-fixed-variant": "#70371d",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#056687",
+                    "on-primary-container": "#fbfcff",
+                    "outline": "#717786",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#2e7c9e",
+                    "on-secondary-fixed-variant": "#004e60",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e9e8ea",
+                    "tertiary-container": "#a76345",
+                    "tertiary": "#8a4b2f",
+                    "on-surface": "#1b1c1e",
+                    "surface-container": "#efedf0",
+                    "on-error-container": "#93000a",
+                    "secondary": "#00677f",
+                    "on-background": "#1b1c1e",
+                    "surface-container-low": "#f5f3f5",
+                    "on-secondary-container": "#005e74",
+                    "error": "#ba1a1a",
+                    "surface": "#faf9fb",
+                    "surface-bright": "#faf9fb",
+                    "primary-fixed-dim": "#88cff5",
+                    "inverse-primary": "#88cff5",
+                    "secondary-fixed-dim": "#60d4f9",
+                    "on-primary-fixed-variant": "#004d67",
+                    "outline-variant": "#c1c6d7",
+                    "secondary-fixed": "#b6ebff",
+                    "surface-container-highest": "#e3e2e4",
+                    "surface-dim": "#dbd9dc",
+                    "on-tertiary-container": "#fffbff",
+                    "background": "#faf9fb",
+                    "inverse-surface": "#2f3032",
+                    "on-surface-variant": "#414754",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#360f00",
+                    "tertiary-fixed-dim": "#ffb597",
+                    "surface-variant": "#e3e2e4",
+                    "primary": "#006384",
+                    "inverse-on-surface": "#f2f0f3",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#001f28",
+                    "tertiary-fixed": "#ffdbcd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+        /* Hide sidebar and headers when embedded in Next.js app */
+        aside[class*="fixed left-0"] {
+            display: none !important;
+        }
+        header[class*="sticky top-0"] {
+            display: none !important;
+        }
+        main[class*="md:ml-64"],
+        main.flex-1 {
+            margin-left: 0 !important;
+        }
+        body {
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-x-hidden">
+<div class="flex min-h-screen">
+<!-- SideNavBar Component -->
+<aside class="hidden md:flex flex-col h-screen w-64 bg-slate-50/60 dark:bg-slate-950/60 backdrop-blur-2xl border-r border-slate-200/20 fixed left-0 top-0 z-40">
+<div class="flex flex-col h-full p-4">
+<div class="mb-8 px-2">
+<h1 class="text-lg font-bold text-cyan-900 dark:white font-plus-jakarta">Admin Panel</h1>
+<p class="text-xs text-on-surface-variant/70 font-medium">The Digital Concierge</p>
+</div>
+<div class="space-y-1 flex-1">
+<a class="flex items-center gap-3 px-4 py-3 bg-cyan-100/50 dark:bg-cyan-900/30 text-cyan-900 dark:text-cyan-100 rounded-lg font-plus-jakarta text-sm font-medium transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-plus-jakarta text-sm font-medium transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+<span>My Bookings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-plus-jakarta text-sm font-medium transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span>Tour Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-plus-jakarta text-sm font-medium transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Team Management</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg font-plus-jakarta text-sm font-medium transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</div>
+<div class="mt-auto pt-6 border-t border-outline-variant/10">
+<button class="w-full flex items-center justify-center gap-2 bg-gradient-to-br from-primary to-primary-container text-white py-3 rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span>New Tour</span>
+</button>
+<div class="flex items-center gap-3 mt-6 px-2">
+<img alt="User Profile" class="w-10 h-10 rounded-full border-2 border-primary-fixed" data-alt="Professional headshot of a travel executive in a clean studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrh5PdkuaHIQsvR1NBlTOwsEP_NCm7GCbUakorb9fu-Sw4TtX4Zcra7IdhUb-Dap-eS6J9-68e_5FTx-3EFN7Pe8LKi-AiXCVWurJn6DD-bpHZjrwV8mx58h_VfdBAQeefxbCdHFlCspMcU6DWTcaXXipAOquvYQDkS-525iD-dIKx6tvLQcyi0xqT-pyYjwPoJu50k6ElhuZwohCeQUd0tdt9qTsn5a-X5Fxbzrq4rdW7F7Qmk4mr-WyIBKisY9Gv42g8A0VlpQ"/>
+<div>
+<p class="text-sm font-bold text-on-surface">Alex Rivera</p>
+<p class="text-[10px] text-on-surface-variant font-label uppercase tracking-wider">Super Admin</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 min-h-screen bg-surface">
+<!-- Top Bar (Contextual) -->
+<header class="sticky top-0 bg-surface/70 backdrop-blur-xl z-30 px-8 py-6 flex justify-between items-center">
+<div>
+<h2 class="text-3xl font-headline font-extrabold tracking-tight text-on-surface">Overview</h2>
+<p class="text-on-surface-variant font-medium">Welcome back to your command center.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<div class="px-8 pb-12 space-y-10">
+<!-- Stats Overview: Asymmetric Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-4 bg-surface-container-lowest p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-label-md font-label font-medium text-on-surface-variant tracking-wide">TOTAL TOURS</p>
+<h3 class="text-5xl font-headline font-extrabold text-primary mt-2">142</h3>
+<p class="text-sm text-green-600 font-bold mt-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                                +12% from last month
+                            </p>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl text-primary/5 select-none" data-icon="map">map</span>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-label-md font-label font-medium text-on-surface-variant tracking-wide">ACTIVE BOOKINGS</p>
+<h3 class="text-5xl font-headline font-extrabold text-secondary mt-2">856</h3>
+<p class="text-sm text-green-600 font-bold mt-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                                +4.2% daily growth
+                            </p>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl text-secondary/5 select-none" data-icon="confirmation_number">confirmation_number</span>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest p-8 rounded-xl bg-gradient-to-br from-primary to-primary-container text-white relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-label-md font-label font-medium text-primary-fixed/80 tracking-wide">REVENUE (YTD)</p>
+<h3 class="text-5xl font-headline font-extrabold mt-2">$2.4M</h3>
+<div class="mt-4 flex items-center gap-2">
+<div class="h-1 flex-1 bg-white/20 rounded-full overflow-hidden">
+<div class="w-3/4 h-full bg-tertiary"></div>
+</div>
+<span class="text-xs font-bold">75% of goal</span>
+</div>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl text-white/10 select-none" data-icon="payments">payments</span>
+</div>
+</section>
+<!-- Manage Tours: High-End Data Table -->
+<section class="bg-surface-container-low rounded-xl p-1 overflow-hidden">
+<div class="bg-surface-container-lowest rounded-lg p-6">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+<div>
+<h3 class="text-2xl font-headline font-extrabold text-on-surface">Manage Tours</h3>
+<p class="text-on-surface-variant text-sm">Review and edit your active global expeditions.</p>
+</div>
+<div class="flex gap-2 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-4 py-2 bg-surface-container-highest text-on-surface rounded-full text-sm font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="filter_list">filter_list</span>
+                                    Filter
+                                </button>
+<button class="flex-1 md:flex-none px-4 py-2 bg-primary text-white rounded-full text-sm font-bold flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="download">download</span>
+                                    Export
+                                </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-separate border-spacing-y-4">
+<thead>
+<tr class="text-on-surface-variant font-label text-xs uppercase tracking-widest">
+<th class="pb-4 px-4 font-semibold">Tour Details</th>
+<th class="pb-4 px-4 font-semibold">Date Range</th>
+<th class="pb-4 px-4 font-semibold">Price</th>
+<th class="pb-4 px-4 font-semibold">Status</th>
+<th class="pb-4 px-4 font-semibold text-right">Actions</th>
+</tr>
+</thead>
+<tbody>
+<!-- Row 1 -->
+<tr class="group hover:bg-surface-container-low transition-colors rounded-xl">
+<td class="py-4 px-4 rounded-l-xl">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden">
+<img alt="Swiss Alps" class="w-full h-full object-cover" data-alt="Majestic snow-capped Swiss Alpine peaks reflected in a crystal clear mountain lake at dawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrfevRIQpJvyQvCHGA07YGUHkg56jnQ2O1C6bmkeqr_cABAXQfPJJtQGOHaP3MF3JGH_pi7_1l_xT2f8VNzaOG3ckMmUIJ_jW1JI65DkuEZasdW1B3Vbgy4HeyzmKyQimAmV92FYlZ_rbGgESo2rzKtoHf5oN54Ljltlg9y65fo1pjHcWH0L_T05a9zPGbQZqHwT1L9f2_RpYzt50mq8HjCefrtEvvfq-HbVksJ_4iyAZUjcqY3G6yryg7ARcVIqy4BiRTjqrEkw"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Swiss Alps Expedition</p>
+<p class="text-xs text-on-surface-variant">Zermatt, Switzerland</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-medium text-sm">Oct 12 - Oct 24, 2024</td>
+<td class="py-4 px-4">
+<span class="font-label font-bold text-on-surface">$4,250</span>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-green-100 text-green-700 text-[10px] font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600"></span>
+                                                Active
+                                            </span>
+</td>
+<td class="py-4 px-4 text-right rounded-r-xl">
+<div class="flex justify-end gap-1">
+<button class="p-2 hover:bg-primary-fixed text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="edit">edit</span>
+</button>
+<button class="p-2 hover:bg-error-container text-error rounded-lg transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="group hover:bg-surface-container-low transition-colors rounded-xl">
+<td class="py-4 px-4 rounded-l-xl">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden">
+<img alt="Kyoto Temple" class="w-full h-full object-cover" data-alt="Traditional red pagoda in Kyoto Japan surrounded by vibrant pink cherry blossoms in spring" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2jA0puhqyVEE5g9Msghrc03oSGNc3anicseLP9QgM2h7rOB7jsqUAh1lp5vdPGcOkIOJwjpg5LpSEbw0bRgkZR3cmfaQevmb8b7bu_payL0R0AZZQ8-zGk4M-3PP3phv8kLSDcuswjVFm-Kxo2jyVEFRndg3Oxn26zuXHLrqbygU0YLEU2ri6PjB5RUxZ0ojPHBA32jeX3R098bChVrL1-7HIEGNPSfwIRvnv26VmubUPWcr00XHeRm-pI2kt4I8jYAxaK01U9g"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Kyoto Heritage Trail</p>
+<p class="text-xs text-on-surface-variant">Kyoto, Japan</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-medium text-sm">Nov 05 - Nov 15, 2024</td>
+<td class="py-4 px-4">
+<span class="font-label font-bold text-on-surface">$3,100</span>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-secondary text-[10px] font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                                                Pending
+                                            </span>
+</td>
+<td class="py-4 px-4 text-right rounded-r-xl">
+<div class="flex justify-end gap-1">
+<button class="p-2 hover:bg-primary-fixed text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="edit">edit</span>
+</button>
+<button class="p-2 hover:bg-error-container text-error rounded-lg transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="group hover:bg-surface-container-low transition-colors rounded-xl">
+<td class="py-4 px-4 rounded-l-xl">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden">
+<img alt="Great Barrier Reef" class="w-full h-full object-cover" data-alt="Underwater view of vibrant coral reef with colorful tropical fish and shimmering turquoise water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBytZEcRlTEAupcxdDIZGNAIybXu7xlnVCNIAzdRXg-rGlFMXF9ZxwZFHVYDTrcFcH5umpMeAEMBqWe-RQq_Og5AASi1xUtKFzTdks3RFwIb5G1OxG49LJpVZsK94eAYAMsMifmZl9iBemLpg5SwWEpDabohTv-YrMEUZnpo7LloOViwMsH7HVRFcmfxtDI6UG4pVe6KdH1gaB25f3IkEpuLHQT194DYM5ZtZQqTzq2bmJ-3_sif1hL0i0yw7mBCpVmgwSX3WR1Ug"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Reef Discovery</p>
+<p class="text-xs text-on-surface-variant">Cairns, Australia</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-4 font-medium text-sm">Dec 01 - Dec 10, 2024</td>
+<td class="py-4 px-4">
+<span class="font-label font-bold text-on-surface">$2,850</span>
+</td>
+<td class="py-4 px-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-green-100 text-green-700 text-[10px] font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600"></span>
+                                                Active
+                                            </span>
+</td>
+<td class="py-4 px-4 text-right rounded-r-xl">
+<div class="flex justify-end gap-1">
+<button class="p-2 hover:bg-primary-fixed text-primary rounded-lg transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="edit">edit</span>
+</button>
+<button class="p-2 hover:bg-error-container text-error rounded-lg transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="delete">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Users and Bookings Views: Content Overlap Cards -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8 pb-12">
+<div class="bg-surface-container-low p-8 rounded-xl relative overflow-hidden">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h4 class="text-xl font-headline font-extrabold text-on-surface">Manage Users</h4>
+<p class="text-on-surface-variant text-sm">5,204 Travelers currently active.</p>
+</div>
+<button class="p-2 bg-surface-container-lowest rounded-lg hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 bg-surface-container-lowest/50 p-3 rounded-lg">
+<div class="w-10 h-10 bg-primary-fixed rounded-full flex items-center justify-center font-bold text-primary">MS</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Marcus Sterling</p>
+<p class="text-[10px] text-on-surface-variant">Explorer • 12 Bookings</p>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-lowest/50 p-3 rounded-lg">
+<div class="w-10 h-10 bg-tertiary-fixed rounded-full flex items-center justify-center font-bold text-tertiary">EL</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Elena Laurent</p>
+<p class="text-[10px] text-on-surface-variant">Connoisseur • 4 Bookings</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="verified">verified</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl relative overflow-hidden">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h4 class="text-xl font-headline font-extrabold text-on-surface">Recent Bookings</h4>
+<p class="text-on-surface-variant text-sm">Real-time reservation stream.</p>
+</div>
+<button class="p-2 bg-surface-container-lowest rounded-lg hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between items-center p-3 border-b border-outline-variant/10">
+<span class="text-sm font-medium">#BK-9021-X</span>
+<span class="text-xs font-bold text-primary">$1,200</span>
+<span class="text-[10px] uppercase font-label text-on-surface-variant">2 mins ago</span>
+</div>
+<div class="flex justify-between items-center p-3 border-b border-outline-variant/10">
+<span class="text-sm font-medium">#BK-8842-A</span>
+<span class="text-xs font-bold text-primary">$5,450</span>
+<span class="text-[10px] uppercase font-label text-on-surface-variant">15 mins ago</span>
+</div>
+<div class="flex justify-between items-center p-3 border-b border-outline-variant/10">
+<span class="text-sm font-medium">#BK-7210-B</span>
+<span class="text-xs font-bold text-primary">$3,100</span>
+<span class="text-[10px] uppercase font-label text-on-surface-variant">42 mins ago</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Component -->
+<footer class="bg-slate-100 dark:bg-slate-900 w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+<div>
+<h4 class="text-lg font-bold text-cyan-900 dark:text-cyan-100 mb-4 font-plus-jakarta">HorizonTours</h4>
+<p class="text-slate-500 dark:text-slate-400 font-plus-jakarta text-sm">Elevating the travel experience through meticulous curation and seamless digital concierge services.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-cyan-800 dark:text-cyan-400">Quick Access</h5>
+<div class="flex flex-col gap-2">
+<a class="text-slate-500 dark:text-slate-400 font-plus-jakarta text-sm hover:underline underline-offset-4" href="#">Sitemap</a>
+<a class="text-slate-500 dark:text-slate-400 font-plus-jakarta text-sm hover:underline underline-offset-4" href="#">Socials</a>
+<a class="text-slate-500 dark:text-slate-400 font-plus-jakarta text-sm hover:underline underline-offset-4" href="#">Newsletter</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-cyan-800 dark:text-cyan-400">Copyright</h5>
+<p class="text-slate-500 dark:text-slate-400 font-plus-jakarta text-sm">© 2024 HorizonTours. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</main>
+</div>
+<!-- Add New Tour Modal (Overlay) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/40 backdrop-blur-sm">
+<div class="bg-surface w-full max-w-2xl rounded-2xl shadow-2xl overflow-hidden relative">
+<div class="p-8 border-b border-outline-variant/10 flex justify-between items-center">
+<div>
+<h3 class="text-2xl font-headline font-extrabold text-on-surface">Add New Expedition</h3>
+<p class="text-on-surface-variant text-sm">Initialize a new journey for the Horizon collection.</p>
+</div>
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<form class="p-8 space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-1">
+<label class="text-xs font-label font-bold text-on-surface-variant uppercase tracking-wider px-1">Tour Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all" placeholder="e.g. Serengeti Sunset Safari" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-label font-bold text-on-surface-variant uppercase tracking-wider px-1">Destination</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all" placeholder="e.g. Tanzania" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-label font-bold text-on-surface-variant uppercase tracking-wider px-1">Start Date</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all" type="date"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-label font-bold text-on-surface-variant uppercase tracking-wider px-1">Base Price ($)</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all" placeholder="5900" type="number"/>
+</div>
+<div class="md:col-span-2 space-y-1">
+<label class="text-xs font-label font-bold text-on-surface-variant uppercase tracking-wider px-1">Tour Narrative</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Describe the soul of this journey..." rows="4"></textarea>
+</div>
+</div>
+<div class="flex items-center gap-4 pt-4">
+<button class="flex-1 py-4 bg-surface-container-highest text-on-surface font-bold rounded-full hover:bg-surface-dim transition-colors" type="button">Discard Draft</button>
+<button class="flex-1 py-4 bg-gradient-to-r from-primary to-primary-container text-white font-bold rounded-full shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all" type="submit">Launch Expedition</button>
+</div>
+</form>
+</div>
+</div>
+</body></html>

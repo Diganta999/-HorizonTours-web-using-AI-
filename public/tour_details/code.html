@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#67daff",
+                    "primary-fixed": "#c1e8ff",
+                    "on-primary-fixed": "#001e2b",
+                    "on-tertiary-fixed-variant": "#70371d",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#056687",
+                    "on-primary-container": "#fbfcff",
+                    "outline": "#717786",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#2e7c9e",
+                    "on-secondary-fixed-variant": "#004e60",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e9e8ea",
+                    "tertiary-container": "#a76345",
+                    "tertiary": "#8a4b2f",
+                    "on-surface": "#1b1c1e",
+                    "surface-container": "#efedf0",
+                    "on-error-container": "#93000a",
+                    "secondary": "#00677f",
+                    "on-background": "#1b1c1e",
+                    "surface-container-low": "#f5f3f5",
+                    "on-secondary-container": "#005e74",
+                    "error": "#ba1a1a",
+                    "surface": "#faf9fb",
+                    "surface-bright": "#faf9fb",
+                    "primary-fixed-dim": "#88cff5",
+                    "inverse-primary": "#88cff5",
+                    "secondary-fixed-dim": "#60d4f9",
+                    "on-primary-fixed-variant": "#004d67",
+                    "outline-variant": "#c1c6d7",
+                    "secondary-fixed": "#b6ebff",
+                    "surface-container-highest": "#e3e2e4",
+                    "surface-dim": "#dbd9dc",
+                    "on-tertiary-container": "#fffbff",
+                    "background": "#faf9fb",
+                    "inverse-surface": "#2f3032",
+                    "on-surface-variant": "#414754",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#360f00",
+                    "tertiary-fixed-dim": "#ffb597",
+                    "surface-variant": "#e3e2e4",
+                    "primary": "#006384",
+                    "inverse-on-surface": "#f2f0f3",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#001f28",
+                    "tertiary-fixed": "#ffdbcd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        /* Hide nav when embedded in Next.js app */
+        nav[class*="fixed top-0"] {
+            display: none !important;
+        }
+        body {
+            padding-top: 0 !important;
+        }
+        main, section {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black text-cyan-900 dark:text-cyan-100 tracking-tight font-headline">HorizonTours</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-headline font-bold tracking-tight text-slate-500 dark:text-slate-400 hover:text-cyan-600 transition-colors duration-300" href="#">Home</a>
+<a class="font-headline font-bold tracking-tight text-cyan-700 dark:text-cyan-400 border-b-2 border-cyan-700 dark:border-cyan-400 pb-1" href="#">Tours</a>
+<a class="font-headline font-bold tracking-tight text-slate-500 dark:text-slate-400 hover:text-cyan-600 transition-colors duration-300" href="#">About</a>
+<a class="font-headline font-bold tracking-tight text-slate-500 dark:text-slate-400 hover:text-cyan-600 transition-colors duration-300" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-slate-600" data-icon="dark_mode">dark_mode</button>
+<button class="px-5 py-2 font-headline font-bold text-cyan-800 dark:text-cyan-400 hover:text-cyan-600 transition-transform active:scale-95">Login</button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2 rounded-full font-headline font-bold shadow-sm active:scale-95 transition-transform">Register</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-20 max-w-7xl mx-auto px-6 lg:px-8">
+<!-- Header Section -->
+<header class="mb-12">
+<div class="flex items-center gap-2 text-primary font-label font-medium mb-4">
+<span class="bg-primary/10 px-3 py-1 rounded-full text-xs tracking-wider uppercase">Featured Destination</span>
+<span class="flex items-center gap-1 text-sm"><span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Amalfi Coast, Italy</span>
+</div>
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold tracking-tight text-on-surface leading-tight">Emerald Waters &amp; Coastal Echoes</h1>
+<div class="flex items-center gap-6 mt-6">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline font-bold text-on-surface">4.9</span>
+<span class="text-on-surface-variant font-label text-sm">(128 Reviews)</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label text-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="schedule">schedule</span> 8 Days • 7 Nights
+                </div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label text-sm">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="group">group</span> Max 12 People
+                </div>
+</div>
+</header>
+<!-- Bento Image Gallery -->
+<section class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[600px] mb-16 rounded-xl overflow-hidden">
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-xl">
+<img alt="Amalfi Coast" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Stunning cinematic wide shot of the Amalfi Coast town clinging to steep cliffs overlooking a vibrant turquoise sea at golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAU2w0hDMg9DRAGALUuJ0e8gyJym2umnDCgn9Ib2ndXyQQbNrdyXtk1at0PjqxC3Z4A0hlzescy5MGWCY0H_5OLsuYXHWjs6jG_4R3Oouh5Z6RxB_iou9uVB6u26Hxfe_AG2oDvyaq2UcvFSUSIfrarUxI0kCHJOCdS7l5OD6RtKBUHmFOt80dl8zzynr0VNv72h4JRNS3j7omyBjgOZb3gOiDBnsv98hl69BDMfcwM4WTHbaNr66XhC08S74QXVZGmsdUsikJEg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden rounded-xl">
+<img alt="Italian Villa" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a charming Italian balcony with blooming pink bougainvillea overlooking the Mediterranean sea under bright sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHvbAL-y7FdzwuD4aRQ_12IzZkrPUueOPAMvR8uCx1tW9VoPwpAE7aB69C878g7Mxn4FLUQSk3YVbqxHnJ1sMW9Z5AUaQh95tpCCmUAlq0XsNDFh4k1QQezLkCe8u4I2BcMuh5pzMnry4QbkbW2pxmsuHxnuxABKIW-gS9b4kseBWWYSbb6_OK-PjBMj8rcJ_fjfI6XHCqKH6MuINnHDsF8LVjeXI-AohFN8AacQESzhuI_LPx7RSKbhuX9wJiyOxujN_gJbKRjA"/>
+</div>
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden rounded-xl">
+<img alt="Coastal Dining" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Exquisite seafood pasta and white wine on a white tablecloth at an outdoor terrace with a backdrop of a coastal sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR4j2-Hy6yV2-URTknExewKZtweKIc377uHdpViAaXzHhnX6VYOejCgHkVQtrmZBo871f9HsGIR94XUQuIS3A6LwWt7LElin3oPYPlMGthi4Evcp76Z4bkzGrusXZNbAsXXmrrxblkHrBWZBg4tQKk9upBzSmy_-haC9Yhc_RQS-YD9bYECaa8yEkDA1gC3ZNYXPFL0lP20yFZ4AeQiKZEq039oe6p2I1Pz5YfjKtYfe1mogOonQso82mFmZxearSCyAqmG8NTcQ"/>
+</div>
+<div class="md:col-span-2 md:row-span-1 relative group overflow-hidden rounded-xl">
+<img alt="Positano Street" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vertical shot of a narrow cobblestone street in Positano with colorful pastel buildings and local boutiques in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGY3EdGustiOX0WSILJz7TKhj9ZNd37HF1EqwshCN5A285choOFnX1y1POPk1ZSclwFJq2eVPFwLQAZ-9rOA-h59DHrGjpkOJCsN_yR5Pawnz0fKxermlauV_VhDJWNZ5P1o0F6ZIF_loyotimcBY7TbqJUOsXWr8q2GIcTLG73zwCEl7nhV6T3cfmtdpSLj5_SfBdE9VmNauhMG-pAI6_l-Exvb5Arco9Dahyqewn06bcjlZGg85rTUYnAKdj3iiMQzjiTp0WWg"/>
+<button class="absolute bottom-6 right-6 bg-surface/90 backdrop-blur-md px-4 py-2 rounded-lg font-label font-bold text-sm shadow-xl flex items-center gap-2 hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="photo_library">photo_library</span> View All Photos
+                </button>
+</div>
+</section>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Details -->
+<div class="lg:col-span-8 space-y-12">
+<!-- Description -->
+<section>
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-6">About the Experience</h3>
+<div class="prose prose-slate max-w-none text-on-surface-variant leading-relaxed text-lg">
+<p class="mb-4">Unveil the timeless allure of the Amalfi Coast, where lemon-scented breezes meet the dramatic salt-spray of the Tyrrhenian Sea. This curated journey is more than a tour; it's an intimate dialogue with Italian heritage. We wander through the labyrinthine streets of Positano, share a glass of Limoncello with local artisans, and sail into secret sea caves known only to the locals.</p>
+<p>Our "Digital Concierge" philosophy ensures every logistical detail is seamless, allowing you to immerse yourself fully in the editorial beauty of the Italian South. From private boat charters to exclusive vineyard tastings, every moment is hand-picked for the discerning traveler.</p>
+</div>
+</section>
+<!-- Itinerary Accordion -->
+<section>
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-6">The Itinerary</h3>
+<div class="space-y-4">
+<!-- Day 1 -->
+<div class="bg-surface-container-low rounded-xl p-6 transition-all hover:bg-surface-container">
+<button class="w-full flex justify-between items-center text-left">
+<span class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold">1</span>
+<span class="font-headline font-bold text-xl">Arrival in Sorrento</span>
+</span>
+<span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</button>
+<div class="mt-4 ml-14 text-on-surface-variant font-body">
+                                Start your journey with a private transfer to your boutique hotel. Enjoy a welcome dinner overlooking the Bay of Naples and Vesuvius.
+                            </div>
+</div>
+<!-- Day 2 -->
+<div class="bg-surface-container-low rounded-xl p-6 transition-all hover:bg-surface-container">
+<button class="w-full flex justify-between items-center text-left">
+<span class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-bold">2</span>
+<span class="font-headline font-bold text-xl">The Positano Promenade</span>
+</span>
+<span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+<!-- Day 3 -->
+<div class="bg-surface-container-low rounded-xl p-6 transition-all hover:bg-surface-container">
+<button class="w-full flex justify-between items-center text-left">
+<span class="flex items-center gap-4">
+<span class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-bold">3</span>
+<span class="font-headline font-bold text-xl">Emerald Grotto &amp; Sea Caves</span>
+</span>
+<span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Reviews -->
+<section>
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-2xl font-headline font-bold text-on-surface">Traveler Stories</h3>
+<button class="text-primary font-label font-bold text-sm flex items-center gap-1 hover:underline">Write a Review <span class="material-symbols-outlined text-sm" data-icon="edit">edit</span></button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/10 shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-slate-200">
+<img alt="Reviewer" class="w-full h-full object-cover" data-alt="Portrait of a smiling young woman with natural light, professional headshot style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgI78YbWNrqzx4FR317r8l-wkTUlqANrC1qKmkPxFOzth3Ubi8aWZzpb5LFFyz5LqY4OIRcMdHhkmARV47HU3w0rmOB_M6vEIGKoqx_2j5JQkVb8aPZZQj9XTLKeHqG6YoyCAmeFxSr-c1Cp2iiv0M0QbS8dsp-9g6TP2_hWY-JKPyvigHDgaApxjbwxZClIB9kKsWRWfADxq0sBdU52V-oIbZOK9SMJBJoxLEaNEEafVD6celzn9eydMyogbI-IZS3BzaDW-zKg"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm">Elena Rossi</h4>
+<p class="text-xs text-on-surface-variant font-label">May 2024</p>
+</div>
+</div>
+<div class="flex mb-3 text-tertiary">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant text-sm italic">"Beyond expectations. The small group size made everything feel so personal. The lunch at the private vineyard in Ravello was life-changing."</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-lowest border border-outline-variant/10 shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-slate-200">
+<img alt="Reviewer" class="w-full h-full object-cover" data-alt="Candid portrait of a smiling middle-aged man outdoors with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoiT77-1tUgbSX1O1LPKYnBsCTo7904YdshI59Sz23pGaOCed3H1-9IKj8tpmLXGc4lzpPOomlCSokt8PInay15xr6KN-_WyWyUu2Nh2v_XWjEvxd0BE2Re0ZOeKet3DWOI_CxoHoOrYoaHRXBJ-JJXuibCPmzrhEhk0IPiGcanSMp6Itg3Qn_7ksBhC8IIztnanogIqM9heMmHkVoqvRAQsxPLrvVE4kCPREh4ZBsMBsYoB1CsG1zpFBpk2tVTNzHJyJzq7RXmQ"/>
+</div>
+<div>
+<h4 class="font-headline font-bold text-sm">Marcus Thorne</h4>
+<p class="text-xs text-on-surface-variant font-label">April 2024</p>
+</div>
+</div>
+<div class="flex mb-3 text-tertiary">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant text-sm italic">"HorizonTours really captures the 'Digital Concierge' spirit. Everything was handled for us, we just had to breathe and enjoy."</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Booking Card (Sticky) -->
+<aside class="lg:col-span-4 sticky top-28">
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl shadow-on-surface/5 p-8 border border-outline-variant/10">
+<div class="flex items-end gap-2 mb-8">
+<span class="text-4xl font-headline font-black text-on-surface">$2,499</span>
+<span class="text-on-surface-variant font-label text-sm mb-1">/ person</span>
+</div>
+<div class="space-y-4 mb-8">
+<div class="bg-surface-container-low rounded-xl p-4">
+<label class="block text-xs font-label font-bold text-on-surface-variant uppercase tracking-widest mb-1">Departure Date</label>
+<div class="flex justify-between items-center">
+<span class="font-headline font-semibold">Sept 14, 2024</span>
+<span class="material-symbols-outlined text-primary" data-icon="calendar_month">calendar_month</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4">
+<label class="block text-xs font-label font-bold text-on-surface-variant uppercase tracking-widest mb-1">Travelers</label>
+<div class="flex justify-between items-center">
+<span class="font-headline font-semibold">2 Guests</span>
+<span class="material-symbols-outlined text-primary" data-icon="person_add">person_add</span>
+</div>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between font-label text-sm">
+<span class="text-on-surface-variant">Tour Base Price (x2)</span>
+<span class="text-on-surface font-semibold">$4,998</span>
+</div>
+<div class="flex justify-between font-label text-sm">
+<span class="text-on-surface-variant">Service Fee</span>
+<span class="text-on-surface font-semibold">$120</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex justify-between">
+<span class="font-headline font-bold text-lg">Total</span>
+<span class="font-headline font-extrabold text-xl text-primary">$5,118</span>
+</div>
+</div>
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary py-5 rounded-full font-headline font-extrabold text-lg shadow-lg hover:shadow-primary/30 transition-all active:scale-[0.98] mb-6">
+                        Reserve Your Seat
+                    </button>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-2 text-[10px] font-label font-bold text-on-surface-variant uppercase tracking-tighter">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified">verified</span> Best Price Guarantee
+                        </div>
+<div class="flex items-center gap-2 text-[10px] font-label font-bold text-on-surface-variant uppercase tracking-tighter">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="lock">lock</span> Secure Payment
+                        </div>
+<div class="flex items-center gap-2 text-[10px] font-label font-bold text-on-surface-variant uppercase tracking-tighter">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="event_available">event_available</span> Instant Confirmation
+                        </div>
+<div class="flex items-center gap-2 text-[10px] font-label font-bold text-on-surface-variant uppercase tracking-tighter">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="support_agent">support_agent</span> 24/7 Support
+                        </div>
+</div>
+</div>
+<div class="mt-6 flex items-center justify-center gap-2 text-on-surface-variant text-sm font-label">
+<span class="material-symbols-outlined text-error text-lg" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+                    Only 4 slots left for this date!
+                </div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-900 w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-bold text-cyan-900 dark:text-cyan-100 mb-6 font-headline">HorizonTours</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-body leading-relaxed">Defining premium travel through curation and care. Your journey, our expertise.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-headline font-bold text-cyan-800 dark:text-cyan-400 text-sm uppercase tracking-widest">Explore</h4>
+<div class="flex flex-col gap-2">
+<a class="text-slate-500 dark:text-slate-400 text-sm hover:underline underline-offset-4" href="#">Sitemap</a>
+<a class="text-slate-500 dark:text-slate-400 text-sm hover:underline underline-offset-4" href="#">Socials</a>
+<a class="text-slate-500 dark:text-slate-400 text-sm hover:underline underline-offset-4" href="#">Newsletter</a>
+</div>
+</div>
+<div>
+<h4 class="font-headline font-bold text-cyan-800 dark:text-cyan-400 text-sm uppercase tracking-widest mb-4">The Horizon Club</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Join our newsletter for exclusive itineraries.</p>
+<div class="flex">
+<input class="bg-white/50 dark:bg-slate-800 border-none rounded-l-lg px-4 py-2 w-full focus:ring-1 focus:ring-cyan-500" placeholder="Email" type="email"/>
+<button class="bg-cyan-800 text-white px-4 py-2 rounded-r-lg font-bold">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-200/50 flex justify-between items-center">
+<p class="text-slate-500 dark:text-slate-400 text-xs">© 2024 HorizonTours. All rights reserved.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-cyan-600 transition-colors" data-icon="language">language</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-cyan-600 transition-colors" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>
